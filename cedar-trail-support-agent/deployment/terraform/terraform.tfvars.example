@@ -1,0 +1,14 @@
+# Copy to `terraform.tfvars` (gitignored) and replace placeholder values.
+project_id      = "your-gcp-project-id"
+region          = "us-central1"
+vertex_location = "us-central1"
+container_image = "us-central1-docker.pkg.dev/your-gcp-project-id/cedar-trail-support/agent:latest"
+
+# Optional managed Agent Engine persistence (set both backends + engine ID):
+# session_backend        = "vertex"
+# memory_backend         = "vertex_memory_bank"
+# vertex_agent_engine_id = "1234567890"
+
+# Optional Model Armor templates:
+# model_armor_prompt_template   = "projects/your-gcp-project-id/locations/us-central1/templates/support-prompt-guard"
+# model_armor_response_template = "projects/your-gcp-project-id/locations/us-central1/templates/support-response-guard"
